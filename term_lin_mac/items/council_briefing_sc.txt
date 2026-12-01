@@ -1,0 +1,8 @@
+{b}Council briefing{/b}
+Santa Clara
+
+{b}What the council member said.{/b} Silicon Valley Power brings in about 13% of the city's General Fund, roughly $45 million this fiscal year, making it the city's 3rd-largest revenue source. About 77% of that, around $35 million, comes from data centers.
+
+{b}How the city describes its approach.{/b} It has managed data center growth for decades, with environmental review, disclosure requirements, and recycled water mandated for cooling (City of Santa Clara, 2026).
+
+{b}What it doesn't say.{/b} The environmental scientist at the public meeting noted that the city has no cap on the number of data centers, and that nothing in law guarantees residents come before revenue.

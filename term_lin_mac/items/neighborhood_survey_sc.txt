@@ -1,0 +1,9 @@
+{b}Neighborhood survey{/b}
+Santa Clara
+
+What your neighbors told you:
+
+{b}Power bills.{/b} "Power rates here have gone up a lot." Councilmember Kevin Park estimated almost 60%, though residents note rates are still about 58% cheaper than PG&E's (Geha, 2026).
+{b}Property values.{/b} Many own their homes and worry about values rising.
+{b}Who benefits.{/b} Some residents support the project, citing the city's track record. Others ask whether tax revenue will be prioritized over residents.
+{b}What they want to know.{/b} How will this affect our air, water, and power bills?
