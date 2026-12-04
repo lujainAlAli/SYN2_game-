@@ -1,5 +1,7 @@
 References
 
+Anthropic. (2026). Claude [Large language model]. https://claude.ai
+
 Anti-Eviction Mapping Project. (n.d.). Bayview Hunters Point. Retrieved October 24, 2026, from https://antievictionmap.com/bayview-hunters-point
 
 Chien, K. (2025). Guide to data center cooling technologies. Digital Realty. https://www.digitalrealty.com/resources/blog/future-of-data-center-cooling
@@ -35,3 +37,12 @@ Santa Clara Data Centers. (n.d.). Datacentermap.com. https://www.datacentermap.c
 US Data Center Map. (2026, February 20). US data center facilities. https://dcmap.us/stats/
 
 Walker, C., & Goldsmith, I. (2026). From energy use to air quality, how data centers affect US communities. World Resources Institute. https://www.wri.org/insights/us-data-center-growth-impacts
+
+
+AI contribution statement: Used Claude to help troubleshoot bugs and in the creation of the html site, including graphics. 
+Example use cases: 
+"I keep getting [error] when compiling. I think its because [reason] but I'm not sure how to fix it. can you help me fix it." 
+"I need to convert a terminal game into a html, how feasible is that and how long will it take" 
+"can you give me the code to create these graphics for the corresponding scenes : [scenes] ,[graphic in the terminal] in the html version" 
+
+
