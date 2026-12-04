@@ -1,0 +1,695 @@
+Transcript, full game 
+
+This document contains the complete text of the game: every scene (with the Bayview–Hunters Point version where it differs), the player choices, the readable items, and the references. Choice lines show the stat changes as Community / Power / Knowledge. Items marked “BVHP only” only appear for Bayview–Hunters Point players.
+
+Introduction (after name input)
+
+Data centers have existed for a long time, since 1945 to be precise (Enconnex, 2024). However the difference between the data centers being built then and the ones being built now (circa 2024), is the Energy and power they require. Traditional data centers generally consume between 5-10kW of power per rack, whereas AI data centers consume over 60kW of energy per rack. This massive jump in energy has a plethora of negative impacts on the land that data centers are built on and the people surrounding them. As a national and global tech hub that houses some of the biggest names in tech, California is ranked 3rd in the US in terms of the number of current data center facilities and projects (US Data Center Map, 2026), a disproportionate amount of which are located near marginalized communities (Walker & Goldsmith, 2026), such as Bayview Hunters-Point (BVHP).
+
+Scene 1: Moving in
+
+Santa Clara version SCENE 1:Moving in 2026-05-25
+
+You moved into your Santa Clara apartment a few days ago. You haven’t met everyone yet, but the neighbors seem friendly from afar. Eggs are on the stove, coffee is brewing, and you check the news app. At the top: “New AI Data Center Proposed Near Existing Commercial Developments.”
+
+Bayview–Hunters Point version
+
+You moved into your Bayview apartment a few days ago. You haven’t met everyone yet, but the neighbors seem friendly from afar. Eggs are on the stove, coffee is brewing, and you check the news app. Nothing in the major feeds. Then a friend sends you a link to the San Francisco Bay View, a local Black-owned newspaper: “Another AI Data Center Campus on Paul Avenue?”
+
+Choices
+
+-   Open and read the news article → Scene 2 (Community +0, Power +0, Knowledge +1)
+-   Scroll past the news → Scene 3 (Community +0, Power +0, Knowledge +0)
+
+Scene 2: Read the article
+
+Santa Clara version The story names the company and the site, a lot just across the street, zoned next to existing office and commercial buildings. At the bottom is a public council meeting date. You add it to your calendar.
+
+Ding, Breakfast is ready. You take it outside.
+
+Bayview–Hunters Point version
+
+The article names the company and the site. It’s in an industrial zone on Paul Avenue, right next to where people live. The article notes two data centers already in the area: a 45 MW Digital Realty facility, and a Novva facility that has built its first 9 MW and plans to grow to 36 MW. Those sites were found only through a private market-research company, because the city doesn’t track data centers. The only meeting notice is a small line at the bottom. You add it to your calendar.
+
+Choices
+
+-   Take breakfast outside → Scene 4 (Community +0, Power +0, Knowledge +0)
+
+Scene 3: Scrolled past
+
+Santa Clara version You scroll past it to a video of a dog learning to ride a skateboard. Ding, the eggs are ready.
+
+You take Breakfast outside.
+
+Bayview–Hunters Point version
+
+You scroll past it to a video of a dog learning to ride a skateboard. Ding, the eggs are ready.
+
+Choices
+
+-   Take breakfast outside → Scene 4 (Community +0, Power +0, Knowledge +0)
+
+Scene 4: Breakfast
+
+Santa Clara version You take breakfast outside. Your neighbor waves.
+
+Bayview–Hunters Point version
+
+You take breakfast outside. Your neighbor waves.
+
+Choices
+
+-   Wave back → Scene 5 (Community +1, Power +1, Knowledge +1)
+-   Ignore the neighbor → Scene 7 (Community -1, Power -1, Knowledge +0)
+
+Scene 5: Neighbor
+
+Santa Clara version They introduce themselves. They’ve lived here 12 years. “Did you see the news about the data center? I’d love to talk about it over coffee sometime.”
+
+Bayview–Hunters Point version
+
+They introduce themselves. They’ve lived here 25 years. “Did you see the news about the data center? I’d love to talk about it over coffee sometime.”
+
+Choices
+
+-   Schedule a coffee → Scene 6 (Community +1, Power +1, Knowledge +1)
+-   Say yes but never follow up → Scene 7 (Community -1, Power -1, Knowledge +0)
+
+Scene 6: Coffee with neighbor
+
+Santa Clara version 2026-06-01 Your neighbor is worried about their bills. “Power rates here have gone up a lot. Councilmember Kevin Park estimated almost 60%. To be fair, we’re still about 58% cheaper than PG&E, which is why people put up with it.” (Geha, 2026) They also own their home and are worried about property values rising.
+
+Bayview–Hunters Point version
+
+Your neighbor talks about trucks. “At all hours. Big ones. And some nights the backup generators turn on and the whole block smells like gasoline.” They tell you the city code for this zone (PDR-2) literally warns that it “may require trucking activity multiple times per day, including trucks with up to 18 wheels or more… at any time of the day or night,” along with noise, vibrations, and odors (San Francisco Planning Code § 210.3). “Everyone’s asking the same thing: why is another industrial project being proposed in our neighborhood?” (Kapor Foundation, 2025)
+
+Choices
+
+-   Next day → Scene 7 (Community +0, Power +0, Knowledge +0)
+
+Scene 7: Social media
+
+2026-06-01 On the bus home, you scroll Instagram. A viral post: “THIS DATA CENTER WILL POISON OUR WATER AND KILL PEOPLE. SHARE BEFORE THEY DELETE THIS.”
+
+Choices
+
+-   Believe the post and repost it → Scene 8 (Community +0, Power -1, Knowledge -1)
+-   Investigate and fact-check → Scene 9 (Community +0, Power +0, Knowledge +1)
+
+Scene 8: Reposted
+
+Your post gets attention. Then a scientist replies in the comments pointing out the post’s claims aren’t supported, and your credibility takes a hit.
+
+Scene 9: Fact-checked
+
+You find the post exaggerates. But you also learn something real: no AI data center in California has been fully transparent about its water use, so nobody can say how much water these centers use or where it comes from. The truth is less dramatic than the post, but that lack of disclosure is a real problem.
+
+Scene 10: Meeting #1 (prepared)
+
+2026-06-12 THE PUBLIC MEETING you arrive prepared, with questions in your notes.
+
+Choices
+
+-   Continue → Scene 12 (Community +0, Power +0, Knowledge +0)
+
+Scene 11: Meeting #1 (unprepared)
+
+2026-06-12 THE PUBLIC MEETING you only noticed the meeting on the shared calendar. You squeeze it in, feeling unprepared.
+
+Choices
+
+-   Continue → Scene 12 (Community +0, Power +0, Knowledge +0)
+
+Scene 12: Public Meeting #1
+
+Santa Clara version The meeting opens with boring agenda items. Then the data center comes up. Council member: “Silicon Valley Power brings in about 13% of our General Fund, roughly $45 million this fiscal year, making it our 3rd-largest revenue source. And about 77% of that, around $35 million, comes from data centers. We’ve managed data center growth responsibly for decades, with environmental review, disclosure requirements, and recycled water mandated for cooling. (City of Santa Clara, 2026)” Company rep: “We’ll follow all city requirements. We expect jobs, investment, and tax revenue, and we’ll use efficient cooling.” Environmental scientist: “Santa Clara does better than most. Data centers here disclose their cooling systems, water type, and projected water use during environmental review. But the city has no cap on the number of data centers, and nothing in law guarantees residents come before revenue.” Public comment: Some residents support it, citing the city’s track record. Others ask whether tax revenue will be prioritized over residents.
+
+Bayview–Hunters Point version
+
+Council member: “We welcome investment and tax revenue for San Francisco.” Company rep: “We expect construction jobs and a modern, efficient facility.” City planner (if you ask about numbers): “We do not track the number of data centers in San Francisco.” Data centers have no strict definition in zoning law, so they fall under the “Internet-service exchanges” land use. The city can’t even give a ballpark count. Environmental scientist: “Bayview is already among the most pollution-burdened areas in California. Its CalEnviroScreen scores range from the 75th to the 92nd percentile, meaning some neighborhoods are more polluted than 92% of the state. It has some of San Francisco’s highest asthma hospitalization rates. The Hunters Point Naval Shipyard is a Superfund site that is still being cleaned up, and the PG&E Hunters Point power plant has a long reputation as a major polluter. We have a few dozen data points. Facilities here don’t have to publish energy, water, air, or noise data.” Supervisor Shamann Walton (via statement): There was no community input or transparency on the recent Paul Avenue center.
+
+Choices
+
+-   Bring up concerns and ask questions → Scene 13 (Community +0, Power +1, Knowledge +1)
+-   Disagree using factual evidence → Scene 14 (Community +0, Power +2, Knowledge +0)
+-   Disagree using cherry-picked evidence → Scene 15 (Community +0, Power -1, Knowledge -1)
+-   Speak up anyway → Scene 16 (Community +0, Power -1, Knowledge +0)
+-   Stay silent → Scene 17 (Community +0, Power +0, Knowledge +0)
+
+Scene 13: Concerns (after meeting #1)
+
+You ask: “How do we know what this will do to our air, water, and power bills?” It lands well.
+
+Choices
+
+-   Talk to neighbors → Scene 18 (Community +0, Power +0, Knowledge +0)
+-   Talk to the environmental scientist → Scene 19 (Community +0, Power +0, Knowledge +0)
+-   Go home → Scene 20 (Community +0, Power +0, Knowledge +0)
+
+Scene 14: Factual evidence (after meeting #1)
+
+Openly disagree and give factual evidence.
+
+Choices
+
+-   Talk to neighbors → Scene 18 (Community +0, Power +0, Knowledge +0)
+-   Talk to the environmental scientist → Scene 19 (Community +0, Power +0, Knowledge +0)
+-   Go home → Scene 20 (Community +0, Power +0, Knowledge +0)
+
+Scene 15: Cherry-picked evidence (after meeting #1)
+
+A company lawyer points out what you left out. Your credibility drops.
+
+Choices
+
+-   Talk to neighbors → Scene 18 (Community +0, Power +0, Knowledge +0)
+-   Talk to the environmental scientist → Scene 19 (Community +0, Power +0, Knowledge +0)
+-   Go home → Scene 20 (Community +0, Power +0, Knowledge +0)
+
+Scene 16: Misstated a fact (after meeting #1)
+
+You speak up anyway and misstate a fact
+
+Choices
+
+-   Talk to neighbors → Scene 18 (Community +0, Power +0, Knowledge +0)
+-   Talk to the environmental scientist → Scene 19 (Community +0, Power +0, Knowledge +0)
+-   Go home → Scene 20 (Community +0, Power +0, Knowledge +0)
+
+Scene 17: Stayed silent (after meeting #1)
+
+you stay silent.
+
+After the meeting:
+
+Choices
+
+-   Talk to neighbors → Scene 18 (Community +0, Power +0, Knowledge +0)
+-   Talk to the environmental scientist → Scene 19 (Community +0, Power +0, Knowledge +0)
+-   Go home → Scene 20 (Community +0, Power +0, Knowledge +0)
+
+Scene 18: Talked to neighbors
+
+Talk to neighbors
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 19: Talked to scientist
+
+Talk to the environmental scientist and get their contact.
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 20: Went home
+
+Go home
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 21: Investigation
+
+2026-06-13
+
+The next meeting is in 3 weeks. You realize you don’t understand enough to make an informed choice. You have time for up to 3 of the following. If you pick none, you walk into the next meeting uninformed.
+
+Choices
+
+-   Discuss the environmental report with the scientist → Scene 22 (Community +0, Power +0, Knowledge +2)
+-   Organize a neighborhood meeting → Scene 23 (Community +2, Power +0, Knowledge +1)
+-   Try to meet the company rep → Scene 27 (Community +0, Power +0, Knowledge +1)
+-   Hear about the biomonitoring pilot → Scene 127 (Community +1, Power +0, Knowledge +1) — BVHP only
+-   Visit the construction site → Scene 128 (Community +0, Power +0, Knowledge +1) — BVHP only
+-   Try to meet the council member → Scene 129 (Community +0, Power +1, Knowledge +1) — BVHP only
+-   Try to meet the council member → Scene 46 (Community +0, Power +1, Knowledge +1) — Santa Clara only
+-   Move on to the next meeting → Scene 30 (Community +0, Power +0, Knowledge +0)
+
+Scene 22: Scientist
+
+2026-06-14 Discuss the environmental report with the scientist.
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 23: Neighborhood meeting
+
+2026-06-14 Organize a neighborhood meeting.
+
+Choices
+
+-   Oppose → Scene 24 (Community +1, Power +0, Knowledge +0)
+-   Support → Scene 25 (Community +1, Power +0, Knowledge +0)
+-   Gather questions → Scene 26 (Community +1, Power +0, Knowledge +1)
+
+Scene 24: Opposed
+
+2026-06-14 Oppose
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 25: Supported
+
+2026-06-14 Support
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 26: Gathered questions
+
+2026-06-14 Gather questions
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 27: Company rep
+
+2026-06-14 Try to meet the company rep. They promise jobs, investment, tax revenue, environmentally friendly cooling, and transparency.
+
+Choices
+
+-   Press them → Scene 28 (Community +0, Power +1, Knowledge +1)
+-   Accept it → Scene 29 (Community +0, Power +0, Knowledge +0)
+
+Scene 28: Pressed the rep
+
+2026-06-14 Press them
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 29: Accepted the pitch
+
+2026-06-14 Accept it
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 30: The Whistleblower
+
+An anonymous employee messages you. They say the company has been vague about backup generators and cooling plans.
+
+Choices
+
+-   Share the information publicly → Scene 31 (Community +0, Power +0, Knowledge +0)
+-   Bring it to the scientist first → Scene 32 (Community +0, Power +1, Knowledge +1)
+-   Ignore the message → Scene 33 (Community +0, Power +0, Knowledge +0)
+
+Scene 31: Shared publicly
+
+share it publicly
+
+Choices
+
+-   Continue → Scene 34 (Community +0, Power +0, Knowledge +0)
+
+Scene 32: Told the scientist
+
+bring it to the scientist first
+
+Choices
+
+-   Continue → Scene 34 (Community +0, Power +0, Knowledge +0)
+
+Scene 33: Ignored it
+
+ignore it
+
+Choices
+
+-   Continue → Scene 34 (Community +0, Power +0, Knowledge +0)
+
+Scene 34: Public Meeting #2
+
+2026-06-27 PUBLIC MEETING #2
+
+Choices
+
+-   Oppose the project → Scene 35 (Community +0, Power +0, Knowledge +0)
+-   Fight for environmental and economic safeguards → Scene 36 (Community +0, Power +0, Knowledge +0)
+-   Push for a moratorium → Scene 37 (Community +0, Power +0, Knowledge +0)
+-   Stay quiet → Scene 38 (Community +0, Power +0, Knowledge +0)
+
+Scene 35: Opposed
+
+Oppose the project.
+
+Choices
+
+-   Continue → Scene 39 (Community +0, Power +0, Knowledge +0)
+
+Scene 36: Safeguards
+
+Fight for environmental and economic safeguards.
+
+Choices
+
+-   Continue → Scene 40 (Community +0, Power +0, Knowledge +0)
+
+Scene 37: Moratorium push
+
+Push for a moratorium
+
+Choices
+
+-   Continue → Scene 41 (Community +0, Power +0, Knowledge +0)
+
+Scene 38: Could not contribute
+
+You watch the meeting but can’t contribute. There’s backlash from some residents, but many are in support. The permit passes.
+
+Choices
+
+-   Continue → Scene 42 (Community +0, Power +0, Knowledge +0)
+
+Scene 39: Rejected
+
+The project doesn’t go through.
+
+Choices
+
+-   Five years later → Scene 43 (Community +0, Power +0, Knowledge +0)
+
+Scene 40: Proceeds with safeguards
+
+It proceeds with safeguards and continuous checks to make sure the company isn’t acting illegally.
+
+Choices
+
+-   Five years later → Scene 44 (Community +0, Power +0, Knowledge +0)
+
+Scene 41: Moratorium granted
+
+A pause is granted.
+
+Choices
+
+-   Five years later → Scene 43 (Community +0, Power +0, Knowledge +0)
+
+Scene 42: Limited oversight
+
+Construction proceeds with limited oversight, and neighbors begin to feel the impacts.
+
+Choices
+
+-   Five years later → Scene 45 (Community +0, Power +0, Knowledge +0)
+
+Scene 127: Biomonitoring pilot
+
+A local doctor, Dr. Ahsmia Sumchai, is proposing a biomonitoring pilot to track the health effects of the Digital Realty and Novva facilities on residents. If you pick this option in BVHP, you hear about it and gain the Biomonitoring Proposal item (Harmony, 2026). (K+1, C+1)
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 128: Construction site
+
+Visit the construction site. (K+1) You see heavy truck traffic. You learn the Digital Realty site has diesel backup generators, and not all have diesel particulate filters. Residents say generators run at night and the air smells of gasoline. This evidence is circumstantial, but it’s what people have, because nothing is required to be reported.
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 129: Council member
+
+Try to meet the council member. They say they want economic development and are watching public backlash. They tell you the city’s Chief Economist, Ted Egan, says data centers rarely make economic sense in SF: land and power are expensive, water is limited, and benefits are mostly construction jobs and some tax revenue, since data centers need few employees (Li, 2025).
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 46: Council member (Santa Clara)
+
+Santa Clara version 2026-06-14 Try to meet the council member. They say Santa Clara has managed data center growth responsibly for decades, and that the city’s finances depend on it. They walk you through the numbers: Silicon Valley Power brings in about 13% of the General Fund, and about 77% of that comes from data centers. (City of Santa Clara, 2026)
+
+Bayview–Hunters Point version
+
+The proposed center is scaled back significantly or delayed permanently. Community and environmental justice networks are much stronger, though people still face ongoing economic and environmental challenges.
+
+Choices
+
+-   Continue → Scene 21 (Community +0, Power +0, Knowledge +0)
+
+Scene 43: Ending: green and active
+
+Santa Clara version
+
+2031-05-25 The neighborhood stays green and the community remains politically active. Growth is modest, and people are generally happy. The city starts debating a data center cap in earnest.
+
+Bayview–Hunters Point version
+
+The proposed center is scaled back significantly or delayed permanently. Community and environmental justice networks are much stronger, though people still face ongoing economic and environmental challenges.
+
+Scene 44: Ending: growth with guardrails
+
+Santa Clara version
+
+2031-05-25 Economic growth is high and guardrails mostly hold. Some gentrification occurs, but people are generally content. Silicon Valley Power now supplies an even larger share of the city’s revenue, and a new debate begins: can the city keep growing data centers and stay carbon neutral at the same time?
+
+Bayview–Hunters Point version
+
+The data center operates. Many initially get construction and engineering jobs, but most are dropped after the first year, since the center needs very limited human input to run. Tax revenue is gained but unequally distributed across San Francisco. Activist groups must continually monitor the company to maintain the safeguards.
+
+Scene 45: Ending: unchecked
+
+Santa Clara version
+
+2031-05-25 Energy bills climb further. The city’s dependence on data center revenue deepens, with no cap in place and no law putting residents first. Residents begin to feel the city’s priorities have shifted.
+
+Bayview–Hunters Point version
+
+Noise complaints and energy bills slowly rise. People begin to notice and get tired. Multiple data centers are now in the neighborhood, and the community is divided over whether the economic benefits are worth it. Competition between housing and commercial uses pushes housing prices up and displaces residents. Pollution and energy use climb. Environmental justice organizations keep fighting for accountability, but it’s an uphill battle
+
+Items
+
+News article (Santa Clara)
+
+------------------------------------------------------------------------
+SANTA CLARA, Calif. — Santa Clara is reportedly considering a new data center development as demand for artificial intelligence, cloud computing, and digital storage continues to grow. The proposed facility would add to the city’s already significant presence in the data center industry
+
+Santa Clara is no stranger to Data centers, as it hosts around ⅓ of the facilities (~69) in California (Santa Clara Data Centers, n.d.). In fact, The first modern data center in the US was built in Santa Clara by exodus communication in 1996. This 15,000 sqft facility paved the way for a new framework in Santa Clara (Farney, 2026). What differentiates Santa Clara from your average data center hub is that data centers have been embedded within the community rather than imposed on them… for now.
+
+News article (Bayview–Hunters Point)
+
+------------------------------------------------------------------------
+
+SAN FRANCISCO, Calif. — Bayview-Hunters Point could become the site of another major data center development as demand for artificial intelligence, cloud computing, and digital infrastructure continues to grow. The proposed project, located along Paul Avenue, would add to an area that already hosts two data center facilities.
+
+These figures were identified through private-market data companies and industry research rather than a comprehensive city-maintained inventory.
+
+In fact, San Francisco’s Planning Department has acknowledged that it does not formally track the number of data centers operating within city limits. Instead, these facilities have historically been classified under broader land-use categories, making it difficult to establish an official count.
+
+Bayview-Hunters Point has a long history of industrial activity, making its industrial corridors attractive for large-scale infrastructure developments. However, the growing concentration of data centers has raised questions about electricity demand, environmental impacts, noise, and the distribution of industrial development within the neighborhood.
+
+Public Announcement Date: May 25, 2025
+
+Environmental report (Santa Clara)
+
+Environmental Report: Santa Clara Data Centers
+
+April 2026
+
+Santa Clara is one of the largest data center markets in the United States, with significant electricity demand driven by cloud computing, artificial intelligence, and digital infrastructure.
+
+Energy Usage: Electricity demand is relatively well documented through Silicon Valley Power, the city’s municipal utility. However, actual electricity consumption is not consistently disclosed for every individual facility.
+
+Projected Water Usage: Some development proposals include estimates of projected water consumption based on facility size and cooling requirements.
+
+Actual Water Usage and Sources: Despite projected estimates, actual annual water consumption and specific water sources are not consistently disclosed at the facility level. Public information does not provide a comprehensive breakdown of potable versus recycled water usage.
+
+Conclusion: Santa Clara provides relatively substantial information about data center electricity demand, but significant gaps remain in reporting actual water consumption and water sourcing (Next 10, 2026).
+
+Environmental report (BVHP)
+
+Environmental Report: Bayview-Hunters Point Data Centers
+
+April 2026
+
+Bayview-Hunters Point already hosts two data centers: a 45 MW Digital Realty facility, and a Novva facility that has built its first 9 MW and plans to grow to 36 MW. These sites were identified through a private market-research company, because San Francisco does not track data centers.
+
+Existing Pollution Burden: Bayview-Hunters Point scores between the 75th and 92nd percentile on CalEnviroScreen, meaning some neighborhoods are more polluted than 92% of the state (OEHHA, 2023). It has some of San Francisco’s highest asthma hospitalization rates (Kapor Foundation, 2025). The Hunters Point Naval Shipyard is a Superfund site that is still being cleaned up, and the PG&E Hunters Point power plant has a long reputation as a major polluter.
+
+Energy, Water, Air, and Noise: Facilities here do not have to publish energy, water, air, or noise data. Only a few dozen data points exist for the area.
+
+Backup Generators: The Digital Realty site has diesel backup generators, and not all have diesel particulate filters. Residents say generators run at night and the air smells of gasoline. This evidence is circumstantial, because nothing is required to be reported.
+
+Conclusion: Bayview-Hunters Point already carries a heavy pollution burden, and very little public information exists about what its data centers add to it. The biggest gap is not one missing number but the fact that no one is required to measure or report.
+
+Neighborhood survey (Santa Clara)
+
+Neighborhood survey Santa Clara
+
+What your neighbors told you:
+
+Power bills. “Power rates here have gone up a lot.” Councilmember Kevin Park estimated almost 60%, though residents note rates are still about 58% cheaper than PG&E’s (Geha, 2026). Property values. Many own their homes and worry about values rising. Who benefits. Some residents support the project, citing the city’s track record. Others ask whether tax revenue will be prioritized over residents. What they want to know. How will this affect our air, water, and power bills?
+
+Neighborhood survey (BVHP)
+
+Neighborhood survey Bayview-Hunters Point
+
+What your neighbors told you:
+
+Trucks and noise. Big trucks at all hours. The zoning for this area (PDR-2) allows trucking at any time of day or night, along with noise, vibrations, and odors (San Francisco Planning Code § 210.3; Kapor Foundation, 2025). Air. Some nights the backup generators turn on and the block smells like gasoline. Who is nearby. The site is close to homes, public transportation, and senior housing. Why here? Why is another industrial project being proposed in our neighborhood? Supervisor Shamann Walton said there was no community input or transparency on the recent Paul Avenue center.
+
+Scientist’s notes
+
+Location rules: restrict where developers can build based on groundwater risk, air pollution, and community approval. Efficiency: server and storage virtualization runs multiple virtual servers on one physical machine, meaning fewer servers, lower energy, and less space. Cooling: traditional air cooling uses AC, fans, and vents. Free cooling uses outside air or water to cut energy use. Liquid cooling uses water or coolants and is more efficient than air (Chien, 2025). Smart controls: real-time monitoring catches wasted energy. AI systems like SustainDC can delay flexible workloads, like backups, until the grid is cleaner, charge batteries off-peak, and manage cooling (Naug et al., 2024). Accountability: tracking specific and measarubale environmental sustainability metrics like PUE, WUE, ERR. PUE: Energy efficiency metric, Compare the energy consumption of computing applications and infrastructure equipment with the energy consumption of IT equipment. WUE:Measure the data centre’s water efficiency. ERR:Measure the percentage of electronic waste generated by the data centre that is recycled or properly disposed of, reducing environmental pollution (Murino et al., 2023). Disclosure: strict public reporting of energy, water, and emissions.
+
+Council briefing (Santa Clara)
+
+Council briefing Santa Clara
+
+What the council member said. Silicon Valley Power brings in about 13% of the city’s General Fund, roughly $45 million this fiscal year, making it the city’s 3rd-largest revenue source. About 77% of that, around $35 million, comes from data centers.
+
+How the city describes its approach. It has managed data center growth for decades, with environmental review, disclosure requirements, and recycled water mandated for cooling (City of Santa Clara, 2026).
+
+What it doesn’t say. The environmental scientist at the public meeting noted that the city has no cap on the number of data centers, and that nothing in law guarantees residents come before revenue.
+
+Council briefing (BVHP)
+
+Council briefing San Francisco
+
+What the council member said. They want economic development and are watching public backlash.
+
+What the city’s Chief Economist says. Ted Egan says data centers rarely make economic sense in San Francisco. Land and power are expensive, water is limited, and the benefits are mostly construction jobs and some tax revenue, since data centers need few employees.
+
+What the city can’t tell you. San Francisco does not track the number of data centers. They have no strict definition in zoning law, so they fall under the “Internet-service exchanges” land use, and the city can’t give even a ballpark count.
+
+Company brochure
+
+NEXUS DIGITAL INFRASTRUCTURE Powering the Future of Connectivity
+
+Reliable Infrastructure. Limitless Possibilities.
+
+Who We Are
+
+Nexus Digital Infrastructure is a fictional data center company specializing in secure, high-performance digital infrastructure. We provide businesses with the computing capacity, connectivity, and storage solutions needed to operate in an increasingly digital world.
+
+With a focus on reliability, scalability, and innovation, we support the growing demands of cloud computing, artificial intelligence, and enterprise technology.
+
+Our Services Colocation: Secure server space for businesses and technology companies. Cloud Infrastructure: Scalable computing and storage solutions. AI Computing: High-performance infrastructure designed for artificial intelligence workloads. Network Connectivity: Reliable connections to major telecommunications networks. Enterprise Hosting: Secure and dependable infrastructure for business operations. Our Facilities
+
+Our facilities are designed to support continuous operations through:
+
+Advanced cooling systems. Redundant electrical infrastructure. Backup power systems. 24/7 security and monitoring. High-speed fiber-optic connectivity. Sustainability and Efficiency
+
+At Nexus, we recognize the growing environmental demands of digital infrastructure. We aim to improve operational efficiency through advanced cooling technologies, responsible energy management, and ongoing infrastructure improvements.
+
+We believe that the future of digital infrastructure depends on balancing technological growth with environmental responsibility.
+
+Looking Ahead
+
+As artificial intelligence, cloud computing, and global connectivity continue to expand, Nexus Digital Infrastructure is committed to providing the infrastructure necessary to power tomorrow’s digital economy.
+
+NEXUS DIGITAL INFRASTRUCTURE
+
+Building the foundation of a connected future.
+
+Website: www.nexusdigital.example
+
+Misinformation lesson
+
+Misinformation lesson
+
+You reposted: “THIS DATA CENTER WILL POISON OUR WATER AND KILL PEOPLE. SHARE BEFORE THEY DELETE THIS.”
+
+A scientist’s reply showed why it didn’t hold up. Before you share the next post, check:
+
+Urgency and strong emotion. “Share before they delete this” is designed to make you act before you think. No source. Look for the permit, the environmental review, the utility filing, or the meeting record the claim comes from. Certainty about the future. A post that says exactly what will happen usually knows less than one that says what is still unknown.
+
+The real problem here is quieter than the post: no AI data center in California has been fully transparent about its water use. An exaggerated claim is easy to dismiss, which can bury a real one.
+
+Biomonitoring proposal
+
+Hunter’s Point Biomonitoring proposal
+
+Paul Avenue AI Data Center Comprehensive Monitoring Initiative
+
+PILOT PROGRAM PROPOSAL JUNE 2025
+
+1.  Project Overview
+
+The Hunters Point Biomonitoring Foundation proposes a one-year pilot program to establish a comprehensive environmental and human biomonitoring system for the Paul Avenue AI Data Center Campus in South Central Bayview-Hunters Point, San Francisco.
+
+The proposed initiative would adapt the community exposure research model developed through the Hunters Point Community Biomonitoring Program to evaluate potential environmental exposures associated with high-density AI data center infrastructure.
+
+The project would focus on the campus located between 200 and 400 Paul Avenue, which is situated near residential properties, public transportation, and senior housing.
+
+2.  Pilot Program Objectives
+
+The proposed one-year initiative would pursue five primary objectives:
+
+Develop a Conceptual Site Model (CSM) identifying potential contaminant sources, exposure pathways, and nearby sensitive populations. Establish a one-mile monitoring zone centered around the Paul Avenue/Exeter residential intersection. Install environmental monitoring equipment around the three-block campus perimeter. Conduct voluntary human biomonitoring among residents and workers within the target area. Establish a baseline environmental database to support ongoing community health research. 3. Environmental Monitoring
+
+The initiative proposes monitoring five environmental categories:
+
+Air quality: Particulate matter, nitrogen dioxide, sulfur dioxide, carbon monoxide, ozone, lead, and volatile organic compounds. Soil: Selected heavy metals, petroleum hydrocarbons, and other potential legacy contaminants. Noise: Continuous decibel measurements to distinguish facility-generated noise from Caltrain and neighborhood transit activity. Temperature: Monitoring localized heat conditions around the facility. Built environment: Assessment of potential exposure pathways involving buildings, utility corridors, groundwater, and surrounding infrastructure. 4. Human Biomonitoring
+
+Residents and workers within the proposed one-mile target zone would be invited to participate voluntarily in urinary biomonitoring.
+
+The proposal identifies the Mosaic Diagnostics EnviroTOX Complete + Metals test as a potential laboratory testing option.
+
+Testing would evaluate selected biomarkers associated with environmental chemicals, volatile organic compounds, metals, and other substances.
+
+Individual results would remain confidential, with aggregated findings used for community research.
+
+5.  Conceptual Site Model
+
+The project would develop a scientific framework examining potential exposure pathways associated with historical industrial land uses and modern data center operations.
+
+Potential areas of investigation include:
+
+Diesel backup generators and associated (Harmony, 2026)
+
+Bayview–Hunters Point background
+
+BVHP is a neighborhood in Southeast San Francisco (SF) with a diverse population: 40% Asian, 23% Hispanic, 21% African American, 8% white, 7% other. BVHP remains the largest population of black people in SF and has often been dubbed “the last black neighborhood” in SF. The area has a long and painful history painted by industrial pollution, redlining, brownfielding and gentrification. In 1937, the Home Owner’s Loan Corporation made a redlining map, 2 districts in BVHP received the lowest possible grades, making the neighborhood ineligible for loans and mortgages, thus deincetivizing home purchase and making it harder to bounce back after the great depression.In 1939, the US Navy bought and repurposed the Hunter’s Point shipyard (HPS) to build naval warships. The start of WWII spurred mass migration from around the US for a job at the shipyard, including a large black population from the South. By 1945, the area contained a ⅓ black population, most of which worked in the navy shipyards. Due to institutional racism , black people were denied housing in “High grade” areas of SF and pushed into BVHP. The closure of the shipyard in 1974 caused many black people to become unemployed(Anti-Eviction Mapping Project, n.d.). In1980, several chemical and radiological contaminants were found in HPS, due to the decommission of radioactive ships at the site in the 1960s. This led to its eventual decommission and declaration as a “superfund site” after attempts at decontamination failed. (CERCLA) requires responsible parties to perform cleanups. The US navy is still in the process of managing clean ups to this day(“History and legacy of environmental racism,” 2022). Redevelopment and the opening of the T third street train drove up housing prices in the area, pricing out longtime residents. This combination makes BVHP disproportionately vulnerable to health conditions and economic costs . For example, CES (CalEnviroScreen) a scientific mapping tool developed by OEHHA to identify and provide insight into which communities are most affected by environmental pollutants rank BVHP between the 75th and 92nd percentiles, meaning that some neighborhoods have pollution that is worse than 92% of other neighborhoods in California (OEHHA, 2023). This is evident as it has some of the highest rates of asthma-related hospitalizations in San Francisco (Kapor Foundation, 2025).
+
+References
+
+Anti-Eviction Mapping Project. (n.d.). Bayview Hunters Point. Retrieved October 24, 2026, from https://antievictionmap.com/bayview-hunters-point
+
+Chien, K. (2025). Guide to data center cooling technologies. Digital Realty. https://www.digitalrealty.com/resources/blog/future-of-data-center-cooling
+
+City of Santa Clara. (2026, October 2). City of Santa Clara to discuss comprehensive approach to data center development. City News | City of Santa Clara. https://www.santaclaraca.gov/Home/Components/News/News/45709/3171
+
+Enconnex. (2024, March 22). The history of data centers: An exponential evolution. https://www.enconnex.com/data-center-history-and-evolution/
+
+Farney, M. (2026, June). Powering prosperity: How Santa Clara turned data centers into civic infrastructure. Data Center Frontier. https://www.datacenterfrontier.com/site-selection/article/55381102/powering-prosperity-how-santa-clara-turned-data-centers-into-civic-infrastructure
+
+Geha, J. (2026, October 8). Santa Clara, California’s capital of data centers, weighs more regulations. KQED. https://www.kqed.org/news/12103316/santa-clara-californias-capital-of-data-centers-weighs-more-regulations
+
+Harmony, L. (2026, October 12). HP biomonitoring launches pilot proposal for comprehensive monitoring of the Paul Avenue AI Data Center campus located in South Central Bayview hunters point. San Francisco Bay View. https://sfbayview.com/2026/10/hp-biomonitoring-launches-pilot-proposal-for-comprehensive-monitoring-of-the-paul-avenue-ai-data-center-campus-located-in-south-central-bayview-hunters-point/
+
+History and legacy of environmental racism in the Bayview Hunters Point neighborhood. (2022, November 3). Carleton College Chemistry. https://www.carleton.edu/chemistry/overview/diversity-equity-inclusion-and-respect/our-actions-as-chemists-have-consequences/history-and-legacy-of-environmental-racism-in-the-bayview-hunters-point-neighborhood/
+
+Kapor Foundation. (2025, December 2). The unequal burden of data centers. https://kaporfoundation.org/datacenters-envt-health/
+
+Li, R. (2025, December 18). Bay Area energy constraints are slowing AI data center growth. San Francisco Chronicle. https://www.sfchronicle.com/tech/article/ai-data-center-bay-area-21246492.php
+
+Murino, T., Monaco, R., Nielsen, P. S., Liu, X., Esposito, G., & Scognamiglio, C. (2023). Sustainable energy data centres: A holistic conceptual framework for design and operations. Energies, 16(15), 5764. https://doi.org/10.3390/en16155764
+
+Naug, A., Guillen, A., Luna, R., Gundecha, V., Rengarajan, D., Ghorbanpour, S., Mousavi, S., Babu, A. R., Markovikj, D., Kashyap, L. D., & Sarkar, S. (2024). SustainDC – benchmarking for sustainable data center control. arXiv. https://doi.org/10.48550/arxiv.2408.07841
+
+Next 10. (2026, May 14). The intersection of data center development, water availability, and environmental justice in California. https://www.next10.org/sites/default/files/2026-05/Data-Centers-Water-Use-Report-Final.pdf
+
+OEHHA. (2023). CalEnviroScreen. California Office of Environmental Health Hazard Assessment. https://oehha.ca.gov/calenviroscreen
+
+San Francisco Planning Code § 210.3. American Legal Publishing Code Library. https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-20123
+
+Santa Clara Data Centers. (n.d.). Datacentermap.com. https://www.datacentermap.com/usa/california/santa-clara/
+
+US Data Center Map. (2026, February 20). US data center facilities. https://dcmap.us/stats/
+
+Walker, C., & Goldsmith, I. (2026). From energy use to air quality, how data centers affect US communities. World Resources Institute. https://www.wri.org/insights/us-data-center-growth-impacts
