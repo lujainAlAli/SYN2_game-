@@ -1,8 +1,0 @@
-{b}Council briefing{/b}
-San Francisco
-
-{b}What the council member said.{/b} They want economic development and are watching public backlash.
-
-{b}What the city's Chief Economist says.{/b} Ted Egan says data centers rarely make economic sense in San Francisco. Land and power are expensive, water is limited, and the benefits are mostly construction jobs and some tax revenue, since data centers need few employees.
-
-{b}What the city can't tell you.{/b} San Francisco does not track the number of data centers. They have no strict definition in zoning law, so they fall under the "Internet-service exchanges" land use, and the city can't give even a ballpark count.
