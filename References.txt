@@ -1,0 +1,37 @@
+References
+
+Anti-Eviction Mapping Project. (n.d.). Bayview Hunters Point. Retrieved October 24, 2026, from https://antievictionmap.com/bayview-hunters-point
+
+Chien, K. (2025). Guide to data center cooling technologies. Digital Realty. https://www.digitalrealty.com/resources/blog/future-of-data-center-cooling
+
+City of Santa Clara. (2026, October 2). City of Santa Clara to discuss comprehensive approach to data center development. City News | City of Santa Clara. https://www.santaclaraca.gov/Home/Components/News/News/45709/3171
+
+Enconnex. (2024, March 22). The history of data centers: An exponential evolution. https://www.enconnex.com/data-center-history-and-evolution/
+
+Farney, M. (2026, June). Powering prosperity: How Santa Clara turned data centers into civic infrastructure. Data Center Frontier. https://www.datacenterfrontier.com/site-selection/article/55381102/powering-prosperity-how-santa-clara-turned-data-centers-into-civic-infrastructure
+
+Geha, J. (2026, October 8). Santa Clara, California’s capital of data centers, weighs more regulations. KQED. https://www.kqed.org/news/12103316/santa-clara-californias-capital-of-data-centers-weighs-more-regulations
+
+Harmony, L. (2026, October 12). HP biomonitoring launches pilot proposal for comprehensive monitoring of the Paul Avenue AI Data Center campus located in South Central Bayview hunters point. San Francisco Bay View. https://sfbayview.com/2026/10/hp-biomonitoring-launches-pilot-proposal-for-comprehensive-monitoring-of-the-paul-avenue-ai-data-center-campus-located-in-south-central-bayview-hunters-point/
+
+History and legacy of environmental racism in the Bayview Hunters Point neighborhood. (2022, November 3). Carleton College Chemistry. https://www.carleton.edu/chemistry/overview/diversity-equity-inclusion-and-respect/our-actions-as-chemists-have-consequences/history-and-legacy-of-environmental-racism-in-the-bayview-hunters-point-neighborhood/
+
+Kapor Foundation. (2025, December 2). The unequal burden of data centers. https://kaporfoundation.org/datacenters-envt-health/
+
+Li, R. (2025, December 18). Bay Area energy constraints are slowing AI data center growth. San Francisco Chronicle. https://www.sfchronicle.com/tech/article/ai-data-center-bay-area-21246492.php
+
+Murino, T., Monaco, R., Nielsen, P. S., Liu, X., Esposito, G., & Scognamiglio, C. (2023). Sustainable energy data centres: A holistic conceptual framework for design and operations. Energies, 16(15), 5764. https://doi.org/10.3390/en16155764
+
+Naug, A., Guillen, A., Luna, R., Gundecha, V., Rengarajan, D., Ghorbanpour, S., Mousavi, S., Babu, A. R., Markovikj, D., Kashyap, L. D., & Sarkar, S. (2024). SustainDC – benchmarking for sustainable data center control. arXiv. https://doi.org/10.48550/arxiv.2408.07841
+
+Next 10. (2026, May 14). The intersection of data center development, water availability, and environmental justice in California. https://www.next10.org/sites/default/files/2026-05/Data-Centers-Water-Use-Report-Final.pdf
+
+OEHHA. (2023). CalEnviroScreen. California Office of Environmental Health Hazard Assessment. https://oehha.ca.gov/calenviroscreen
+
+San Francisco Planning Code § 210.3. American Legal Publishing Code Library. https://codelibrary.amlegal.com/codes/san_francisco/latest/sf_planning/0-0-0-20123
+
+Santa Clara Data Centers. (n.d.). Datacentermap.com. https://www.datacentermap.com/usa/california/santa-clara/
+
+US Data Center Map. (2026, February 20). US data center facilities. https://dcmap.us/stats/
+
+Walker, C., & Goldsmith, I. (2026). From energy use to air quality, how data centers affect US communities. World Resources Institute. https://www.wri.org/insights/us-data-center-growth-impacts
