@@ -656,6 +656,8 @@ BVHP is a neighborhood in Southeast San Francisco (SF) with a diverse population
 
 References
 
+Anthropic. (2026). Claude [Large language model]. https://claude.ai
+
 Anti-Eviction Mapping Project. (n.d.). Bayview Hunters Point. Retrieved October 24, 2026, from https://antievictionmap.com/bayview-hunters-point
 
 Chien, K. (2025). Guide to data center cooling technologies. Digital Realty. https://www.digitalrealty.com/resources/blog/future-of-data-center-cooling
